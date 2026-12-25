@@ -1,0 +1,60 @@
+{
+  "theme": "navy-gold",
+  "brand_mark": "範例品牌工作室・專業服務總覽",
+  "cells": [
+    {
+      "id": "A",
+      "icon": "globe",
+      "title": "官方網站",
+      "subtitle": "example.com 服務說明",
+      "cta": "點擊開啟網站 →",
+      "badge": "",
+      "highlight": "none"
+    },
+    {
+      "id": "B",
+      "icon": "price",
+      "title": "方案價目表",
+      "subtitle": "透明公開・含稅報價",
+      "cta": "點擊查看方案 →",
+      "badge": "",
+      "highlight": "none"
+    },
+    {
+      "id": "C",
+      "icon": "upload",
+      "title": "線上估價",
+      "subtitle": "回傳需求快速評估",
+      "cta": "點擊傳送資料 →",
+      "badge": "專人回覆",
+      "highlight": "none"
+    },
+    {
+      "id": "D",
+      "icon": "coupon",
+      "title": "新客折 $500",
+      "subtitle": "優惠碼 WELCOME100",
+      "cta": "點擊領取說明 →",
+      "badge": "限時優惠",
+      "highlight": "soft"
+    },
+    {
+      "id": "E",
+      "icon": "social",
+      "title": "社群粉專",
+      "subtitle": "案例分享與最新動態",
+      "cta": "點擊前往追蹤 →",
+      "badge": "",
+      "highlight": "none"
+    },
+    {
+      "id": "F",
+      "icon": "phone",
+      "title": "急件聯繫",
+      "subtitle": "0900-000-000",
+      "cta": "點擊立即通知專人 →",
+      "badge": "優先處理",
+      "highlight": "strong"
+    }
+  ]
+}

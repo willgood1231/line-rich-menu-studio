@@ -1,0 +1,11 @@
+output/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+.vscode/
+.idea/
+.env
+my_menu.json
